@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+history/
+history_db.json
+*.tmp
+*.log
+gpt_image_app_recovered.py
+gpt_image_app_recovered_u.py
+gpt_image_app.py.bak-broken-*
+gpt_image_app.py.corrupted-backup
+.claude/

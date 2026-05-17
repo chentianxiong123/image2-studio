@@ -1,0 +1,11 @@
+{
+  "api_base": "https://api.example.com/v1",
+  "api_edit_base": "",
+  "model": "gpt-image-2",
+  "auth": "Bearer <token>",
+  "size": "auto",
+  "quality": "auto",
+  "format": "b64_json",
+  "style": "无（原始）",
+  "theme": "dark"
+}
